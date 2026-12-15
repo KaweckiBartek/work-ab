@@ -6,7 +6,7 @@ Przed pracą przeczytaj [README warsztatu](README.md) i instrukcje w odpowiednim
 
 Bieżące zadanie: `repos/rezerwo-app/tickets/REZ-101.md`. Plany: `repos/rezerwo-app/.plans/REZ-101.md` i `repos/rezerwo-app/.plans/REZ-101-changes.md`. Nie przeglądaj `backup/`, chyba że uczestnik wyraźnie o to poprosi.
 
-Publikuj tylko na własny fork, po zgodzie uczestnika. Jeden PR do `jploskonka/work-ab:main`; nie scalaj go. Odczytuj Rooms CI z Actions forka dla SHA gałęzi PR. Nie diagnozuj ani nie naprawiaj przygotowanych usterek frontendu przed W5. W W5 uzyskaj raz, przed rozpoczęciem, wyraźną zgodę na cykl napraw, commitów i pushy na gałąź PR. Zmieniaj wyłącznie kod aplikacji. Jeśli narzędzie wymaga zgody, poczekaj na nią; poza tym nie wymagaj przeglądu każdej iteracji. Pokaż końcowy diff i status CI do przeglądu.
+Publikuj tylko na własny fork, po zgodzie uczestnika. Jeden PR do `jploskonka/work-ab:main`; nie scalaj go. Sprawdzaj Rooms CI dla bieżącej wersji PR-a na karcie **Checks** w repozytorium warsztatu. Nie diagnozuj ani nie naprawiaj przygotowanych usterek frontendu przed W5. W W5 uzyskaj raz, przed rozpoczęciem, wyraźną zgodę na cykl napraw, commitów i pushy na gałąź PR. Zmieniaj wyłącznie kod aplikacji. Jeśli narzędzie wymaga zgody, poczekaj na nią; poza tym nie wymagaj przeglądu każdej iteracji. Pokaż końcowy diff i status CI do przeglądu.
 
 Uruchom środowisko z katalogu głównego: `docker compose up -d --build --wait`. OpenWiki działa pod `http://127.0.0.1:8787/mcp`; nie rejestruj go w Claude Code automatycznie.
 
