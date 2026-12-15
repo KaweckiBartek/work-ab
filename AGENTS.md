@@ -10,4 +10,6 @@ Publikuj tylko na własny fork, po zgodzie uczestnika. Jeden PR do `jploskonka/w
 
 Uruchom środowisko z katalogu głównego: `docker compose up -d --build --wait`. OpenWiki działa pod `http://127.0.0.1:8787/mcp`; nie rejestruj go w Claude Code automatycznie.
 
+OpenWiki to wiki warsztatu (`wiki: workshop`) ze źródłami reguł biznesowych, m.in. `openwiki/week-policy.md` (sekcja `finance-week`). Gdy plan lub zadanie ma otwarte pytanie o regułę domenową, sprawdź je tam (narzędzia `openwiki_search` i `openwiki_read`) zamiast zgadywać, i podaj stronę oraz sekcję źródła.
+
 Aby znaleźć definicję C#, uruchom z `repos/rezerwo-app` polecenie `docker compose -f ../../compose.yml exec -T dotnet csharp-definition PLIK WIERSZ KOLUMNA`. Podaj ścieżkę względem `repos/rezerwo-app`; numeruj od 1. Dopisz `metody`, aby wypisać metody z dokumentu definicji. To polecenie powłoki, nie wbudowane narzędzie LSP Claude Code.
